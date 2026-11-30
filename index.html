@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="pt-BR">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Gerenciador de Estoque</title>
+</head>
+<body>
+    <header>
+        <h1>Gerenciador de Estoque</h1> 
+    </header>
+
+    <main>
+
+        <section class="painel-resumo">
+            
+            <div class="cabecalho-resumo">
+                <h2>Resumo do estoque</h2>
+                
+                <button class="botao">Cadastrar Produto</button>
+            </div>
+
+            <div class="indicadores">
+
+                <div class="cartao">
+                    <h3>Total de Produtos</h3>
+                </div>
+
+                <div class="cartao">
+                    <span class="etiqueta">Atenção</span>
+                    <h3>Estoque baixo</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>Valor em Estoque</h3>
+                    <p>R$ 0,00</p>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="modal-cadastro">
+            <div class="conteudo-modal">
+                <h2>Cadastrar Produto</h2>
+            
+                    <form>
+                        <label for="nomeProduto">Nome do produto</label>
+                        <input type="text" id="nomeProduto" required 
+                        placeholder="Digite o nome do produto">
+
+                        <label for="categoria">Categoria</label>
+                            <select id="categoria" required>
+                                <option value="">Selecione uma categoria</option>
+                                <option value="eletronicos">Eletrônicos</option>
+                                <option value="alimentos">Alimentos</option>
+                                <option value="limpeza">Limpeza</option>
+                                <option value="vestuario">Vestuário</option>
+                                <option value="outros">Outros</option>
+                            </select>
+
+                            <label for="precoCompra">Preço de compra</label>
+                            <input type="number" id="precoCompra" min="0" step="0.01"  required
+                            placeholder="Digite o preço de compra" >
+
+                            <label for="precoVenda">Preço de venda</label>
+                            <input type="number" id="precoVenda" min="0" step="0.01" required
+                            placeholder="Digite o preço de venda">
+
+                            <label for="quantidadeEstoque">Quantidade em Estoque</label>
+                            <input type="number" id="quantidadeEstoque" min="0" step="1" required 
+                            placeholder="Digite a quantidade em estoque">
+
+                            <label for="estoqueMinimo">Estoque mínimo</label>
+                            <input type="number" id="estoqueMinimo" min="0" step="1" required 
+                            placeholder="Digite o estoque mínimo">
+
+                            <div class="acoes-formulario">
+                                <button type="button" class="botao-cancelar">Cancelar</button>
+                                <button type="submit" class="botao-salvar">Salvar Produto</button>
+                            </div>
+                    </form>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
